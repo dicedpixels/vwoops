@@ -1,0 +1,15 @@
+{
+    "commands.vwoops.add.all.failed": "Nothing to add",
+    "commands.vwoops.add.all.success": "Added %s holdable blocks",
+    "commands.vwoops.add.failed": "Block is already holdable",
+    "commands.vwoops.add.failed.not_in_tag": "Block is not in #minecraft:enderman_holdable",
+    "commands.vwoops.add.success": "Endermen can now pick up %s",
+    "commands.vwoops.list.list": "Holdable blocks (%s):",
+    "commands.vwoops.list.none": "No holdable blocks",
+    "commands.vwoops.remove.all.failed": "Nothing to remove",
+    "commands.vwoops.remove.all.success": "Removed %s holdable blocks",
+    "commands.vwoops.remove.failed": "Block is not holdable",
+    "commands.vwoops.remove.success": "Endermen can no longer pick up %s",
+    "vwoops.gui.config.multiplayer": "Vwoops is configured on the server. Ask an admin to use the /vwoops command.",
+    "vwoops.gui.config.no_world": "Load a singleplayer world to configure Vwoops."
+}

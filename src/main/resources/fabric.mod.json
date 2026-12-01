@@ -1,0 +1,37 @@
+{
+    "schemaVersion": 1,
+    "id": "vwoops",
+    "version": "${version}",
+    "name": "Vwoops",
+    "description": "Granular control over which blocks Endermen can pick up.",
+    "authors": [
+        "dicedpixels"
+    ],
+    "contact": {
+        "sources": "https://github.com/dicedpixels/vwoops/"
+    },
+    "license": "MIT",
+    "icon": "assets/vwoops/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "xyz.dicedpixels.vwoops.Vwoops"
+        ],
+        "modmenu": [
+            "xyz.dicedpixels.vwoops.client.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "vwoops.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "minecraft": "~26.4-",
+        "java": ">=25",
+        "fabric-api": ">=0.167.1+26.4",
+        "tessel": ">=1.0.0+26.4-pre-2"
+    },
+    "suggests": {
+        "modmenu": ">=22.0.0-alpha.8"
+    }
+}
