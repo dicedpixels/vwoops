@@ -25,17 +25,20 @@ public final class ConfigHolder {
         configFile = file;
         registry = server.registryAccess();
         var stale = Holdables.load(server.registryAccess());
-        if (!stale.isEmpty()) {
-            Vwoops.LOGGER.info("Removed {} stale holdable blocks: {}", stale.size(), stale);
-        }
         if (result == Result.MISSING) {
-            Holdables.addAll(server.registryAccess());
+            initialize(server);
             save();
         } else if (result == Result.INVALID) {
-            Vwoops.LOGGER.warn("Config '{}' is invalid, using defaults and leaving the file unchanged", file);
+            initialize(server);
+            Vwoops.LOGGER.warn("Config '{}' is invalid, using all holdable blocks and leaving the file unchanged", file);
         } else if (!stale.isEmpty()) {
+            Vwoops.LOGGER.info("Removed {} stale holdable blocks: {}", stale.size(), stale);
             save();
         }
+    }
+
+    private static void initialize(MinecraftServer server) {
+        Holdables.addAll(server.registryAccess());
     }
 
     public static void register() {
